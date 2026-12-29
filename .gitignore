@@ -1,0 +1,18 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Large raw public archives (re-downloaded deterministically by ETL script)
+data/raw/*.zip
+data/raw/*.csv
+data/raw/*.xlsx
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
