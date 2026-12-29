@@ -1,0 +1,1254 @@
+{
+  "ablation": {
+    "lp_weak_usd": 178815.51,
+    "lp_weak_time_sec": 1.32,
+    "lp_strong_usd": 191502.74,
+    "lp_strong_time_sec": 5.192,
+    "lp_bound_improvement_usd": 12687.23,
+    "lp_bound_improvement_pct": 7.1,
+    "reference_integer_obj_usd": 231796.68,
+    "root_integrality_gap_weak_pct": 22.86,
+    "root_integrality_gap_strong_pct": 17.38,
+    "integrality_gap_closed_pct": 23.95,
+    "milp_weak_60s": {
+      "obj_usd": 425899.75,
+      "lb_usd": 199763.32,
+      "mip_gap_pct": 53.0962,
+      "time_sec": 46.197,
+      "status": "TerminationCondition.maxTimeLimit"
+    },
+    "milp_strong_60s": {
+      "obj_usd": 422568.99,
+      "lb_usd": 200392.69,
+      "mip_gap_pct": 52.5775,
+      "time_sec": 46.565,
+      "status": "TerminationCondition.maxTimeLimit"
+    }
+  },
+  "sensitivity": {
+    "instance_20_summary": {
+      "node_count": 20,
+      "fc_count": 6,
+      "hub_count": 5,
+      "ds_count": 9,
+      "commodity_count": 104,
+      "total_demand_pallets": 3165.43,
+      "total_demand_tons": 1467.69,
+      "demand_multiplier": 1.0,
+      "fuel_multiplier": 1.0,
+      "spot_multiplier": 1.0,
+      "market_share": 0.1,
+      "pruned_x_vars": 4108,
+      "unpruned_x_vars": 464880,
+      "pruning_reduction_pct": 99.12,
+      "dt_hours": 2,
+      "t_cyc": 12,
+      "t_ext": 30,
+      "cargo_physical_arcs": 149,
+      "solo_hos_blocked_cargo_arcs": 49,
+      "min_comm_pallets": 1.88,
+      "max_comm_pallets": 232.17,
+      "avg_comm_pallets": 30.44
+    },
+    "critical_hub": "HUB_PIT",
+    "scenarios": {
+      "base": {
+        "instance_name": "us_corridor_20",
+        "solver_name": "HiGHS_MILP_WarmStart",
+        "status": "TerminationCondition.maxTimeLimit",
+        "total_cost_usd": 225768.76,
+        "lower_bound_usd": 201754.74,
+        "mip_gap_pct": 10.6366,
+        "solve_time_sec": 47.24,
+        "cost_per_pallet_usd": 71.48,
+        "cost_per_od_ton_km_usd": 0.2874,
+        "cost_per_routed_ton_km_usd": 0.272,
+        "load_factor_vol_pct": 85.87,
+        "load_factor_wt_pct": 49.24,
+        "direct_injection_pct": 74.62,
+        "one_hop_pct": 25.38,
+        "two_plus_hop_pct": 0.0,
+        "total_multihop_pct": 25.38,
+        "empty_miles_total_pct": 24.6,
+        "empty_miles_own_fleet_pct": 35.56,
+        "loaded_veh_km": 84145.2,
+        "empty_veh_km": 27448.9,
+        "total_veh_km": 111594.1,
+        "otd_cpt_pct": 99.71,
+        "late_pct": 0.07,
+        "unmet_pct": 0.22,
+        "total_demand_pallets": 3165.43,
+        "total_demand_tons": 1467.69,
+        "delivered_pallets": 3158.31,
+        "open_hubs": [
+          "HUB_PIT"
+        ],
+        "open_hub_count": 1,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": true,
+            "daily_pallets": 801.63,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 66.8,
+            "peak_slot_pallets": 233.61,
+            "peak_slot_util_pct": 89.85
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 71.0,
+          "OWN_28_REGIONAL": 10.0,
+          "OWN_53_TEAM": 26.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 37.86,
+          "OWN_28_REGIONAL": 3.51,
+          "SPOT_53_ONEWAY": 40.88,
+          "OWN_53_TEAM": 17.75
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 60.0,
+          "OWN_28_REGIONAL": 10.0,
+          "SPOT_53_ONEWAY": 91.0,
+          "OWN_53_TEAM": 18.0
+        },
+        "total_loaded_dispatches": 179.0,
+        "total_empty_dispatches": 70.0,
+        "circuity_factor": 1.0568,
+        "cost_breakdown": {
+          "hub_fixed_usd": 5800.0,
+          "loaded_linehaul_usd": 148211.2,
+          "fleet_ownership_usd": 17728.96,
+          "empty_repositioning_usd": 33750.64,
+          "cargo_handling_usd": 11484.32,
+          "cargo_holding_usd": 424.18,
+          "hub_sortation_usd": 4729.62,
+          "sla_penalty_usd": 3639.85,
+          "total_usd": 225768.76
+        },
+        "model_stats": {
+          "num_binary_vars": 5,
+          "num_integer_vars": 2864,
+          "num_continuous_vars": 9101,
+          "num_constraints": 9080,
+          "num_strong_forcing_cons": 3533
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        }
+      },
+      "demand_plus_20pct": {
+        "instance_name": "us_corridor_20",
+        "solver_name": "HiGHS_MILP_WarmStart",
+        "status": "TerminationCondition.maxTimeLimit",
+        "total_cost_usd": 281761.03,
+        "lower_bound_usd": 235330.23,
+        "mip_gap_pct": 16.4788,
+        "solve_time_sec": 46.556,
+        "cost_per_pallet_usd": 74.33,
+        "cost_per_od_ton_km_usd": 0.2989,
+        "cost_per_routed_ton_km_usd": 0.2916,
+        "load_factor_vol_pct": 85.69,
+        "load_factor_wt_pct": 48.89,
+        "direct_injection_pct": 74.59,
+        "one_hop_pct": 25.41,
+        "two_plus_hop_pct": 0.0,
+        "total_multihop_pct": 25.41,
+        "empty_miles_total_pct": 25.3,
+        "empty_miles_own_fleet_pct": 35.52,
+        "loaded_veh_km": 98358.8,
+        "empty_veh_km": 33311.2,
+        "total_veh_km": 131670.0,
+        "otd_cpt_pct": 98.64,
+        "late_pct": 1.15,
+        "unmet_pct": 0.21,
+        "total_demand_pallets": 3798.49,
+        "total_demand_tons": 1761.21,
+        "delivered_pallets": 3790.54,
+        "open_hubs": [
+          "HUB_MDT",
+          "HUB_PIT",
+          "HUB_CLE"
+        ],
+        "open_hub_count": 3,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": true,
+            "daily_pallets": 183.4,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 11.83,
+            "peak_slot_pallets": 26.0,
+            "peak_slot_util_pct": 7.65
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": true,
+            "daily_pallets": 237.95,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 19.83,
+            "peak_slot_pallets": 69.58,
+            "peak_slot_util_pct": 26.76
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": true,
+            "daily_pallets": 541.78,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 43.34,
+            "peak_slot_pallets": 225.09,
+            "peak_slot_util_pct": 80.39
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 101.0,
+          "OWN_28_REGIONAL": 8.0,
+          "OWN_53_TEAM": 23.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 44.31,
+          "OWN_28_REGIONAL": 2.98,
+          "SPOT_53_ONEWAY": 38.53,
+          "OWN_53_TEAM": 14.18
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 90.0,
+          "OWN_28_REGIONAL": 10.0,
+          "SPOT_53_ONEWAY": 101.0,
+          "OWN_53_TEAM": 15.0
+        },
+        "total_loaded_dispatches": 216.0,
+        "total_empty_dispatches": 93.0,
+        "circuity_factor": 1.0249,
+        "cost_breakdown": {
+          "hub_fixed_usd": 19000.0,
+          "loaded_linehaul_usd": 169563.41,
+          "fleet_ownership_usd": 21916.76,
+          "empty_repositioning_usd": 40448.49,
+          "cargo_handling_usd": 13699.94,
+          "cargo_holding_usd": 736.38,
+          "hub_sortation_usd": 5554.95,
+          "sla_penalty_usd": 10841.1,
+          "total_usd": 281761.03
+        },
+        "model_stats": {
+          "num_binary_vars": 5,
+          "num_integer_vars": 2864,
+          "num_continuous_vars": 9101,
+          "num_constraints": 8760,
+          "num_strong_forcing_cons": 3213
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        }
+      },
+      "diesel_spot_plus_15pct": {
+        "instance_name": "us_corridor_20",
+        "solver_name": "HiGHS_MILP_WarmStart",
+        "status": "TerminationCondition.maxTimeLimit",
+        "total_cost_usd": 241005.79,
+        "lower_bound_usd": 213566.23,
+        "mip_gap_pct": 11.3854,
+        "solve_time_sec": 46.402,
+        "cost_per_pallet_usd": 76.26,
+        "cost_per_od_ton_km_usd": 0.3066,
+        "cost_per_routed_ton_km_usd": 0.2923,
+        "load_factor_vol_pct": 85.8,
+        "load_factor_wt_pct": 49.09,
+        "direct_injection_pct": 73.32,
+        "one_hop_pct": 26.68,
+        "two_plus_hop_pct": 0.0,
+        "total_multihop_pct": 26.68,
+        "empty_miles_total_pct": 33.74,
+        "empty_miles_own_fleet_pct": 38.01,
+        "loaded_veh_km": 83937.3,
+        "empty_veh_km": 42748.1,
+        "total_veh_km": 126685.3,
+        "otd_cpt_pct": 99.66,
+        "late_pct": 0.18,
+        "unmet_pct": 0.16,
+        "total_demand_pallets": 3165.43,
+        "total_demand_tons": 1467.69,
+        "delivered_pallets": 3160.24,
+        "open_hubs": [
+          "HUB_PIT",
+          "HUB_CLE"
+        ],
+        "open_hub_count": 2,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": true,
+            "daily_pallets": 628.03,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 52.34,
+            "peak_slot_pallets": 233.61,
+            "peak_slot_util_pct": 89.85
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": true,
+            "daily_pallets": 214.99,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 17.2,
+            "peak_slot_pallets": 102.57,
+            "peak_slot_util_pct": 36.63
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 124.0,
+          "OWN_28_REGIONAL": 11.0,
+          "OWN_53_TEAM": 20.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 66.7,
+          "OWN_28_REGIONAL": 3.73,
+          "SPOT_53_ONEWAY": 16.94,
+          "OWN_53_TEAM": 12.63
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 123.0,
+          "OWN_28_REGIONAL": 11.0,
+          "SPOT_53_ONEWAY": 36.0,
+          "OWN_53_TEAM": 11.0
+        },
+        "total_loaded_dispatches": 181.0,
+        "total_empty_dispatches": 126.0,
+        "circuity_factor": 1.0489,
+        "cost_breakdown": {
+          "hub_fixed_usd": 11800.0,
+          "loaded_linehaul_usd": 131029.88,
+          "fleet_ownership_usd": 25519.24,
+          "empty_repositioning_usd": 52163.3,
+          "cargo_handling_usd": 11567.67,
+          "cargo_holding_usd": 653.7,
+          "hub_sortation_usd": 4952.34,
+          "sla_penalty_usd": 3319.65,
+          "total_usd": 241005.79
+        },
+        "model_stats": {
+          "num_binary_vars": 5,
+          "num_integer_vars": 2864,
+          "num_continuous_vars": 9101,
+          "num_constraints": 9080,
+          "num_strong_forcing_cons": 3533
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        }
+      },
+      "critical_hub_down": {
+        "instance_name": "us_corridor_20",
+        "solver_name": "HiGHS_MILP_WarmStart",
+        "status": "TerminationCondition.maxTimeLimit",
+        "total_cost_usd": 231557.89,
+        "lower_bound_usd": 203685.47,
+        "mip_gap_pct": 12.0369,
+        "solve_time_sec": 47.336,
+        "cost_per_pallet_usd": 73.36,
+        "cost_per_od_ton_km_usd": 0.2952,
+        "cost_per_routed_ton_km_usd": 0.2883,
+        "load_factor_vol_pct": 83.29,
+        "load_factor_wt_pct": 47.53,
+        "direct_injection_pct": 72.14,
+        "one_hop_pct": 27.86,
+        "two_plus_hop_pct": 0.0,
+        "total_multihop_pct": 27.86,
+        "empty_miles_total_pct": 23.86,
+        "empty_miles_own_fleet_pct": 34.02,
+        "loaded_veh_km": 84961.3,
+        "empty_veh_km": 26622.0,
+        "total_veh_km": 111583.3,
+        "otd_cpt_pct": 99.43,
+        "late_pct": 0.28,
+        "unmet_pct": 0.29,
+        "total_demand_pallets": 3165.43,
+        "total_demand_tons": 1467.69,
+        "delivered_pallets": 3156.34,
+        "open_hubs": [
+          "HUB_MDT",
+          "HUB_CLE"
+        ],
+        "open_hub_count": 2,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": true,
+            "daily_pallets": 100.12,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 6.46,
+            "peak_slot_pallets": 48.55,
+            "peak_slot_util_pct": 14.28
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": true,
+            "daily_pallets": 779.11,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 62.33,
+            "peak_slot_pallets": 234.0,
+            "peak_slot_util_pct": 83.57
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 85.0,
+          "OWN_28_REGIONAL": 12.0,
+          "OWN_53_TEAM": 16.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 44.55,
+          "OWN_28_REGIONAL": 4.89,
+          "SPOT_53_ONEWAY": 39.24,
+          "OWN_53_TEAM": 11.32
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 72.0,
+          "OWN_28_REGIONAL": 14.0,
+          "SPOT_53_ONEWAY": 90.0,
+          "OWN_53_TEAM": 11.0
+        },
+        "total_loaded_dispatches": 187.0,
+        "total_empty_dispatches": 73.0,
+        "circuity_factor": 1.024,
+        "cost_breakdown": {
+          "hub_fixed_usd": 13200.0,
+          "loaded_linehaul_usd": 145739.58,
+          "fleet_ownership_usd": 18429.6,
+          "empty_repositioning_usd": 31468.44,
+          "cargo_handling_usd": 11575.65,
+          "cargo_holding_usd": 431.82,
+          "hub_sortation_usd": 5069.5,
+          "sla_penalty_usd": 5643.3,
+          "total_usd": 231557.89
+        },
+        "model_stats": {
+          "num_binary_vars": 5,
+          "num_integer_vars": 2864,
+          "num_continuous_vars": 9101,
+          "num_constraints": 9080,
+          "num_strong_forcing_cons": 3533
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        },
+        "disabled_hub": "HUB_PIT"
+      }
+    },
+    "base_20_matheuristic_benchmark": {
+      "exact_obj_usd": 225768.76,
+      "exact_lb_usd": 201754.74,
+      "exact_time_sec": 47.24,
+      "dss_fo_obj_usd": 225768.76,
+      "dss_fo_time_sec": 59.879,
+      "dss_fo_gap_vs_exact_pct": 0.0,
+      "dss_fo_warmstart_obj_usd": 229772.55,
+      "dss_fo_iterations": 9,
+      "dss_fo_kpis": {
+        "instance_name": "us_corridor_20",
+        "solver_name": "DSS_RollingHorizon_FO",
+        "status": "matheuristic_converged",
+        "total_cost_usd": 225768.76,
+        "lower_bound_usd": NaN,
+        "mip_gap_pct": 0.0,
+        "solve_time_sec": 59.879,
+        "cost_per_pallet_usd": 71.48,
+        "cost_per_od_ton_km_usd": 0.2874,
+        "cost_per_routed_ton_km_usd": 0.272,
+        "load_factor_vol_pct": 85.87,
+        "load_factor_wt_pct": 49.24,
+        "direct_injection_pct": 74.62,
+        "one_hop_pct": 25.38,
+        "two_plus_hop_pct": 0.0,
+        "total_multihop_pct": 25.38,
+        "empty_miles_total_pct": 24.6,
+        "empty_miles_own_fleet_pct": 35.56,
+        "loaded_veh_km": 84145.2,
+        "empty_veh_km": 27448.9,
+        "total_veh_km": 111594.1,
+        "otd_cpt_pct": 99.71,
+        "late_pct": 0.07,
+        "unmet_pct": 0.22,
+        "total_demand_pallets": 3165.43,
+        "total_demand_tons": 1467.69,
+        "delivered_pallets": 3158.31,
+        "open_hubs": [
+          "HUB_PIT"
+        ],
+        "open_hub_count": 1,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": true,
+            "daily_pallets": 801.63,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 66.8,
+            "peak_slot_pallets": 233.61,
+            "peak_slot_util_pct": 89.85
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 71.0,
+          "OWN_28_REGIONAL": 10.0,
+          "OWN_53_TEAM": 26.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 37.86,
+          "OWN_28_REGIONAL": 3.51,
+          "SPOT_53_ONEWAY": 40.88,
+          "OWN_53_TEAM": 17.75
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 60.0,
+          "OWN_28_REGIONAL": 10.0,
+          "SPOT_53_ONEWAY": 91.0,
+          "OWN_53_TEAM": 18.0
+        },
+        "total_loaded_dispatches": 179.0,
+        "total_empty_dispatches": 70.0,
+        "circuity_factor": 1.0568,
+        "cost_breakdown": {
+          "hub_fixed_usd": 5800.0,
+          "loaded_linehaul_usd": 148211.2,
+          "fleet_ownership_usd": 17728.96,
+          "empty_repositioning_usd": 33750.64,
+          "cargo_handling_usd": 11484.32,
+          "cargo_holding_usd": 424.18,
+          "hub_sortation_usd": 4729.62,
+          "sla_penalty_usd": 3639.85,
+          "total_usd": 225768.76
+        },
+        "model_stats": {
+          "num_binary_vars": 5,
+          "num_integer_vars": 2864,
+          "num_continuous_vars": 9101,
+          "num_constraints": 9080,
+          "num_strong_forcing_cons": 3533
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        }
+      },
+      "column_generation": {
+        "lp_lower_bound_usd": 178815.51,
+        "iterations": 40,
+        "columns_generated": 1301,
+        "arc_based_x_vars": 4108,
+        "compression_ratio": 3.16,
+        "solve_time_sec": 56.855,
+        "converged": false
+      }
+    }
+  },
+  "scalability": {
+    "instance_30_summary": {
+      "node_count": 30,
+      "fc_count": 8,
+      "hub_count": 7,
+      "ds_count": 15,
+      "commodity_count": 204,
+      "total_demand_pallets": 4696.08,
+      "total_demand_tons": 2264.59,
+      "demand_multiplier": 1.0,
+      "fuel_multiplier": 1.0,
+      "spot_multiplier": 1.0,
+      "market_share": 0.1,
+      "pruned_x_vars": 17379,
+      "unpruned_x_vars": 3904560,
+      "pruning_reduction_pct": 99.55,
+      "dt_hours": 1,
+      "t_cyc": 24,
+      "t_ext": 60,
+      "cargo_physical_arcs": 319,
+      "solo_hos_blocked_cargo_arcs": 143,
+      "min_comm_pallets": 1.51,
+      "max_comm_pallets": 232.17,
+      "avg_comm_pallets": 23.02
+    },
+    "column_generation": {
+      "lp_lower_bound_usd": 270934.16,
+      "iterations": 25,
+      "columns_generated": 3688,
+      "arc_based_x_vars": 17379,
+      "compression_ratio": 4.71,
+      "solve_time_sec": 157.842,
+      "converged": false
+    },
+    "monolithic_exact": {
+      "found_feasible": true,
+      "objective_usd": 2061766.52,
+      "lower_bound_usd": NaN,
+      "mip_gap_pct": 0.0,
+      "solve_time_sec": 49.441,
+      "status": "TerminationCondition.maxTimeLimit",
+      "open_hubs": [],
+      "model_stats": {
+        "num_binary_vars": 7,
+        "num_integer_vars": 9991,
+        "num_continuous_vars": 36791,
+        "num_constraints": 36049,
+        "num_strong_forcing_cons": 15933
+      },
+      "audit_passed": true
+    },
+    "dss_fix_and_optimize": {
+      "objective_usd": 453046.76,
+      "lower_bound_ref_usd": 270934.16,
+      "gap_vs_ref_lb_pct": 40.1973,
+      "warmstart_objective_usd": 569201.31,
+      "warmstart_time_sec": 23.489,
+      "dss_active_arc_slots": 816,
+      "fo_iterations": 5,
+      "solve_time_sec": 96.973,
+      "open_hubs": [
+        "HUB_MDT",
+        "HUB_PIT",
+        "HUB_CLE",
+        "HUB_GSO",
+        "HUB_ROC"
+      ],
+      "kpis": {
+        "instance_name": "us_corridor_30_dt1h",
+        "solver_name": "DSS_RollingHorizon_FO",
+        "status": "matheuristic_converged",
+        "total_cost_usd": 453046.76,
+        "lower_bound_usd": 270934.16,
+        "mip_gap_pct": 40.1973,
+        "solve_time_sec": 96.973,
+        "cost_per_pallet_usd": 98.2,
+        "cost_per_od_ton_km_usd": 0.3854,
+        "cost_per_routed_ton_km_usd": 0.379,
+        "load_factor_vol_pct": 69.84,
+        "load_factor_wt_pct": 40.6,
+        "direct_injection_pct": 82.47,
+        "one_hop_pct": 17.3,
+        "two_plus_hop_pct": 0.23,
+        "total_multihop_pct": 17.53,
+        "empty_miles_total_pct": 27.43,
+        "empty_miles_own_fleet_pct": 34.52,
+        "loaded_veh_km": 147679.3,
+        "empty_veh_km": 55825.6,
+        "total_veh_km": 203504.9,
+        "otd_cpt_pct": 96.38,
+        "late_pct": 1.86,
+        "unmet_pct": 1.76,
+        "total_demand_pallets": 4696.08,
+        "total_demand_tons": 2264.59,
+        "delivered_pallets": 4613.35,
+        "open_hubs": [
+          "HUB_MDT",
+          "HUB_PIT",
+          "HUB_CLE",
+          "HUB_GSO",
+          "HUB_ROC"
+        ],
+        "open_hub_count": 5,
+        "hub_metrics": {
+          "HUB_MDT": {
+            "name": "Harrisburg-PA",
+            "open": true,
+            "daily_pallets": 273.26,
+            "daily_cap_pallets": 1550.0,
+            "daily_util_pct": 17.63,
+            "peak_slot_pallets": 79.25,
+            "peak_slot_util_pct": 46.62
+          },
+          "HUB_PIT": {
+            "name": "Pittsburgh-PA",
+            "open": true,
+            "daily_pallets": 133.56,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 11.13,
+            "peak_slot_pallets": 48.08,
+            "peak_slot_util_pct": 36.98
+          },
+          "HUB_CLE": {
+            "name": "Cleveland-OH",
+            "open": true,
+            "daily_pallets": 412.67,
+            "daily_cap_pallets": 1250.0,
+            "daily_util_pct": 33.01,
+            "peak_slot_pallets": 110.99,
+            "peak_slot_util_pct": 79.28
+          },
+          "HUB_BWI": {
+            "name": "Baltimore-MD",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1300.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ALB": {
+            "name": "Albany-NY",
+            "open": false,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_GSO": {
+            "name": "Greensboro-NC",
+            "open": true,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1200.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          },
+          "HUB_ROC": {
+            "name": "Rochester-NY",
+            "open": true,
+            "daily_pallets": 0.0,
+            "daily_cap_pallets": 1000.0,
+            "daily_util_pct": 0.0,
+            "peak_slot_pallets": 0.0,
+            "peak_slot_util_pct": 0.0
+          }
+        },
+        "fleet_size": {
+          "OWN_53_SOLO": 113.0,
+          "OWN_28_REGIONAL": 20.0,
+          "OWN_53_TEAM": 66.0
+        },
+        "fleet_mix_loaded_vkm_pct": {
+          "OWN_53_SOLO": 36.81,
+          "OWN_28_REGIONAL": 4.45,
+          "SPOT_53_ONEWAY": 28.29,
+          "OWN_53_TEAM": 30.45
+        },
+        "loaded_dispatches_by_veh": {
+          "OWN_53_SOLO": 103.0,
+          "OWN_28_REGIONAL": 21.0,
+          "SPOT_53_ONEWAY": 115.0,
+          "OWN_53_TEAM": 48.0
+        },
+        "total_loaded_dispatches": 287.0,
+        "total_empty_dispatches": 147.0,
+        "circuity_factor": 1.0168,
+        "cost_breakdown": {
+          "hub_fixed_usd": 29600.0,
+          "loaded_linehaul_usd": 245289.23,
+          "fleet_ownership_usd": 33240.88,
+          "empty_repositioning_usd": 70942.61,
+          "cargo_handling_usd": 15892.11,
+          "cargo_holding_usd": 915.78,
+          "hub_sortation_usd": 4684.4,
+          "sla_penalty_usd": 52481.75,
+          "total_usd": 453046.76
+        },
+        "model_stats": {
+          "num_binary_vars": 7,
+          "num_integer_vars": 9991,
+          "num_continuous_vars": 36791,
+          "num_constraints": 36049,
+          "num_strong_forcing_cons": 15933
+        },
+        "audit": {
+          "passed": true,
+          "max_comm_balance_err": 0.0,
+          "max_vol_cap_err": 0.0,
+          "max_wt_cap_err": 0.0,
+          "max_fleet_balance_err": 0.0,
+          "max_fleet_size_err": 0.0,
+          "max_hub_cap_err": 0.0,
+          "closed_hub_violations": 0,
+          "hos_violations": 0,
+          "spot_cap_violations": 0,
+          "max_integrality_err": 0.0
+        }
+      }
+    }
+  },
+  "stochastic": {
+    "cvar_alpha": 0.85,
+    "scenario_definitions": [
+      {
+        "scenario_id": "S1_LOW",
+        "label": "Low Demand (-15%)",
+        "probability": 0.15,
+        "demand_multiplier": 0.85,
+        "spot_tariff_multiplier": 0.95,
+        "hub_capacity_multipliers": {}
+      },
+      {
+        "scenario_id": "S2_NOMINAL",
+        "label": "Nominal Baseline (100%)",
+        "probability": 0.4,
+        "demand_multiplier": 1.0,
+        "spot_tariff_multiplier": 1.0,
+        "hub_capacity_multipliers": {}
+      },
+      {
+        "scenario_id": "S3_PROMO_SURGE",
+        "label": "Promo Peak (+15% Dem, +10% Spot)",
+        "probability": 0.25,
+        "demand_multiplier": 1.15,
+        "spot_tariff_multiplier": 1.1,
+        "hub_capacity_multipliers": {}
+      },
+      {
+        "scenario_id": "S4_HOLIDAY_PEAK",
+        "label": "Holiday Surge (+28% Dem, +25% Spot)",
+        "probability": 0.12,
+        "demand_multiplier": 1.28,
+        "spot_tariff_multiplier": 1.25,
+        "hub_capacity_multipliers": {}
+      },
+      {
+        "scenario_id": "S5_WINTER_STORM",
+        "label": "I-80/I-76 Storm (+10% Dem, +30% Spot, PIT/CLE -40% Cap)",
+        "probability": 0.08,
+        "demand_multiplier": 1.1,
+        "spot_tariff_multiplier": 1.3,
+        "hub_capacity_multipliers": {
+          "HUB_PIT": 0.6,
+          "HUB_CLE": 0.6
+        }
+      }
+    ],
+    "eev_deterministic": {
+      "first_stage_usd": 122957.81,
+      "expected_total_cost_usd": 263225.21,
+      "var_usd": 322020.73,
+      "cvar_usd": 386165.0,
+      "worst_case_cost_usd": 402201.06,
+      "worst_case_otd_pct": 91.23,
+      "expected_otd_pct": 97.37,
+      "open_hubs": [
+        "HUB_PIT"
+      ],
+      "own_fleet_size": {
+        "OWN_53_SOLO": 71.0,
+        "OWN_28_REGIONAL": 10.0,
+        "OWN_53_TEAM": 26.0
+      },
+      "solve_time_sec": 3.14,
+      "scenarios": {
+        "S1_LOW": {
+          "label": "Low Demand (-15%)",
+          "probability": 0.15,
+          "first_stage_usd": 122957.81,
+          "recourse_usd": 68704.62,
+          "total_cost_usd": 191662.43,
+          "otd_cpt_pct": 100.0,
+          "late_pallets": 0.0,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 64.3
+        },
+        "S2_NOMINAL": {
+          "label": "Nominal Baseline (100%)",
+          "probability": 0.4,
+          "first_stage_usd": 122957.81,
+          "recourse_usd": 88946.6,
+          "total_cost_usd": 211904.41,
+          "otd_cpt_pct": 100.0,
+          "late_pallets": 0.0,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 80.3
+        },
+        "S3_PROMO_SURGE": {
+          "label": "Promo Peak (+15% Dem, +10% Spot)",
+          "probability": 0.25,
+          "first_stage_usd": 122957.81,
+          "recourse_usd": 179795.39,
+          "total_cost_usd": 302753.2,
+          "otd_cpt_pct": 95.28,
+          "late_pallets": 39.84,
+          "unmet_pallets": 131.92,
+          "spot_recourse_trucks": 93.9
+        },
+        "S4_HOLIDAY_PEAK": {
+          "label": "Holiday Surge (+28% Dem, +25% Spot)",
+          "probability": 0.12,
+          "first_stage_usd": 122957.81,
+          "recourse_usd": 279243.25,
+          "total_cost_usd": 402201.06,
+          "otd_cpt_pct": 91.23,
+          "late_pallets": 89.18,
+          "unmet_pallets": 266.21,
+          "spot_recourse_trucks": 106.4
+        },
+        "S5_WINTER_STORM": {
+          "label": "I-80/I-76 Storm (+10% Dem, +30% Spot, PIT/CLE -40% Cap)",
+          "probability": 0.08,
+          "first_stage_usd": 122957.81,
+          "recourse_usd": 199062.92,
+          "total_cost_usd": 322020.73,
+          "otd_cpt_pct": 95.0,
+          "late_pallets": 0.0,
+          "unmet_pallets": 173.96,
+          "spot_recourse_trucks": 87.1
+        }
+      }
+    },
+    "rp_risk_neutral": {
+      "first_stage_usd": 135313.08,
+      "expected_total_cost_usd": 240156.48,
+      "var_usd": 262185.31,
+      "cvar_usd": 297054.21,
+      "worst_case_cost_usd": 305771.43,
+      "worst_case_otd_pct": 97.9,
+      "expected_otd_pct": 98.95,
+      "open_hubs": [
+        "HUB_MDT",
+        "HUB_PIT",
+        "HUB_CLE",
+        "HUB_BWI"
+      ],
+      "own_fleet_size": {
+        "OWN_53_SOLO": 98.0,
+        "OWN_28_REGIONAL": 0.0,
+        "OWN_53_TEAM": 11.0
+      },
+      "solve_time_sec": 58.12,
+      "scenarios": {
+        "S1_LOW": {
+          "label": "Low Demand (-15%)",
+          "probability": 0.15,
+          "first_stage_usd": 135313.08,
+          "recourse_usd": 62163.9,
+          "total_cost_usd": 197476.98,
+          "otd_cpt_pct": 99.26,
+          "late_pallets": 20.0,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 52.6
+        },
+        "S2_NOMINAL": {
+          "label": "Nominal Baseline (100%)",
+          "probability": 0.4,
+          "first_stage_usd": 135313.08,
+          "recourse_usd": 87114.86,
+          "total_cost_usd": 222427.94,
+          "otd_cpt_pct": 99.11,
+          "late_pallets": 28.12,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 71.9
+        },
+        "S3_PROMO_SURGE": {
+          "label": "Promo Peak (+15% Dem, +10% Spot)",
+          "probability": 0.25,
+          "first_stage_usd": 135313.08,
+          "recourse_usd": 120272.35,
+          "total_cost_usd": 255585.43,
+          "otd_cpt_pct": 99.0,
+          "late_pallets": 36.24,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 92.4
+        },
+        "S4_HOLIDAY_PEAK": {
+          "label": "Holiday Surge (+28% Dem, +25% Spot)",
+          "probability": 0.12,
+          "first_stage_usd": 135313.08,
+          "recourse_usd": 170458.35,
+          "total_cost_usd": 305771.43,
+          "otd_cpt_pct": 97.9,
+          "late_pallets": 81.66,
+          "unmet_pallets": 3.31,
+          "spot_recourse_trucks": 112.1
+        },
+        "S5_WINTER_STORM": {
+          "label": "I-80/I-76 Storm (+10% Dem, +30% Spot, PIT/CLE -40% Cap)",
+          "probability": 0.08,
+          "first_stage_usd": 135313.08,
+          "recourse_usd": 126872.23,
+          "total_cost_usd": 262185.31,
+          "otd_cpt_pct": 99.04,
+          "late_pallets": 33.53,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 85.4
+        }
+      },
+      "composite_obj_usd": 240156.48,
+      "lower_bound_usd": 204512.15
+    },
+    "rp_cvar_averse": {
+      "first_stage_usd": 167112.3,
+      "expected_total_cost_usd": 235618.22,
+      "var_usd": 249305.22,
+      "cvar_usd": 279631.67,
+      "worst_case_cost_usd": 287213.29,
+      "worst_case_otd_pct": 99.32,
+      "expected_otd_pct": 99.84,
+      "open_hubs": [
+        "HUB_MDT",
+        "HUB_PIT",
+        "HUB_CLE",
+        "HUB_BWI"
+      ],
+      "own_fleet_size": {
+        "OWN_53_SOLO": 123.0,
+        "OWN_28_REGIONAL": 0.0,
+        "OWN_53_TEAM": 13.0
+      },
+      "solve_time_sec": 58.91,
+      "scenarios": {
+        "S1_LOW": {
+          "label": "Low Demand (-15%)",
+          "probability": 0.15,
+          "first_stage_usd": 167112.3,
+          "recourse_usd": 37118.14,
+          "total_cost_usd": 204230.44,
+          "otd_cpt_pct": 99.91,
+          "late_pallets": 2.52,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 23.7
+        },
+        "S2_NOMINAL": {
+          "label": "Nominal Baseline (100%)",
+          "probability": 0.4,
+          "first_stage_usd": 167112.3,
+          "recourse_usd": 54405.44,
+          "total_cost_usd": 221517.74,
+          "otd_cpt_pct": 99.91,
+          "late_pallets": 2.97,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 37.3
+        },
+        "S3_PROMO_SURGE": {
+          "label": "Promo Peak (+15% Dem, +10% Spot)",
+          "probability": 0.25,
+          "first_stage_usd": 167112.3,
+          "recourse_usd": 80753.9,
+          "total_cost_usd": 247866.2,
+          "otd_cpt_pct": 99.91,
+          "late_pallets": 3.42,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 54.7
+        },
+        "S4_HOLIDAY_PEAK": {
+          "label": "Holiday Surge (+28% Dem, +25% Spot)",
+          "probability": 0.12,
+          "first_stage_usd": 167112.3,
+          "recourse_usd": 120100.99,
+          "total_cost_usd": 287213.29,
+          "otd_cpt_pct": 99.32,
+          "late_pallets": 24.13,
+          "unmet_pallets": 3.31,
+          "spot_recourse_trucks": 73.1
+        },
+        "S5_WINTER_STORM": {
+          "label": "I-80/I-76 Storm (+10% Dem, +30% Spot, PIT/CLE -40% Cap)",
+          "probability": 0.08,
+          "first_stage_usd": 167112.3,
+          "recourse_usd": 82192.92,
+          "total_cost_usd": 249305.22,
+          "otd_cpt_pct": 99.91,
+          "late_pallets": 3.27,
+          "unmet_pallets": 0.0,
+          "spot_recourse_trucks": 48.4
+        }
+      },
+      "composite_obj_usd": 257624.95,
+      "lower_bound_usd": 226418.1
+    },
+    "wait_and_see_expected_usd": 238908.57,
+    "wait_and_see_by_scenario": {
+      "S1_LOW": 182051.41,
+      "S2_NOMINAL": 226231.35,
+      "S3_PROMO_SURGE": 259318.83,
+      "S4_HOLIDAY_PEAK": 292865.6,
+      "S5_WINTER_STORM": 264184.22
+    },
+    "vss_usd": 23068.73,
+    "vss_pct": 8.76,
+    "cvar_reduction_usd": 106533.33,
+    "cvar_reduction_pct": 27.59,
+    "evpi_usd": 1247.91
+  }
+}
