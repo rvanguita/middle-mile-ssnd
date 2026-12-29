@@ -1,0 +1,162 @@
+{
+  "341": {
+    "node_id": "FC_EWR",
+    "role": "FC",
+    "official_faf5_name": "New York NY-NJ-CT-PA (NJ Part)",
+    "logistics_park": "Exit 8A / Cranbury, NJ",
+    "lat": 40.324,
+    "lon": -74.477
+  },
+  "421": {
+    "node_id": "FC_PHL",
+    "role": "FC",
+    "official_faf5_name": "Philadelphia PA-NJ-DE-MD (PA Part)",
+    "logistics_park": "Bensalem / Lower Bucks, PA",
+    "lat": 40.104,
+    "lon": -74.933
+  },
+  "393": {
+    "node_id": "FC_CMH",
+    "role": "FC",
+    "official_faf5_name": "Columbus OH",
+    "logistics_park": "Rickenbacker Logistics Park, OH",
+    "lat": 39.814,
+    "lon": -82.927
+  },
+  "171": {
+    "node_id": "FC_ORD",
+    "role": "FC",
+    "official_faf5_name": "Chicago IL-IN-WI (IL Part)",
+    "logistics_park": "Joliet / I-55 Intermodal, IL",
+    "lat": 41.525,
+    "lon": -88.081
+  },
+  "182": {
+    "node_id": "FC_IND",
+    "role": "FC",
+    "official_faf5_name": "Indianapolis IN",
+    "logistics_park": "Plainfield / I-70 Park, IN",
+    "lat": 39.704,
+    "lon": -86.399
+  },
+  "371": {
+    "node_id": "FC_CLT",
+    "role": "FC",
+    "official_faf5_name": "Charlotte NC-SC (NC Part)",
+    "logistics_park": "Charlotte / I-85 Corridor, NC",
+    "lat": 35.227,
+    "lon": -80.843
+  },
+  "429": {
+    "node_id": "HUB_MDT",
+    "role": "HUB",
+    "official_faf5_name": "Rest of PA",
+    "logistics_park": "Carlisle / I-81-I-76 Mega-Hub, PA",
+    "lat": 40.201,
+    "lon": -77.189
+  },
+  "422": {
+    "node_id": "HUB_PIT",
+    "role": "HUB",
+    "official_faf5_name": "Pittsburgh PA-OH-WV (PA Part)",
+    "logistics_park": "Cranberry / I-76-I-79 Hub, PA",
+    "lat": 40.686,
+    "lon": -80.108
+  },
+  "392": {
+    "node_id": "HUB_CLE",
+    "role": "HUB",
+    "official_faf5_name": "Cleveland OH",
+    "logistics_park": "Akron / Macedonia I-80 Hub, OH",
+    "lat": 41.281,
+    "lon": -81.559
+  },
+  "241": {
+    "node_id": "HUB_BWI",
+    "role": "HUB",
+    "official_faf5_name": "Baltimore MD",
+    "logistics_park": "Sparrows Point / I-95 Hub, MD",
+    "lat": 39.218,
+    "lon": -76.484
+  },
+  "361": {
+    "node_id": "HUB_ALB",
+    "role": "HUB",
+    "official_faf5_name": "Albany NY  CFS Area",
+    "logistics_park": "Rotterdam / I-87-I-90 Hub, NY",
+    "lat": 42.785,
+    "lon": -73.963
+  },
+  "363": {
+    "node_id": "DS_NYC",
+    "role": "DS",
+    "official_faf5_name": "New York NY-NJ-CT-PA (NY Part)",
+    "logistics_park": "Queens / Bronx Metro DS, NY",
+    "lat": 40.761,
+    "lon": -73.833
+  },
+  "251": {
+    "node_id": "DS_BOS",
+    "role": "DS",
+    "official_faf5_name": "Boston MA-RI-NH-CT (MA Part)",
+    "logistics_park": "Milford / I-495 DS, MA",
+    "lat": 42.139,
+    "lon": -71.516
+  },
+  "91": {
+    "node_id": "DS_BDL",
+    "role": "DS",
+    "official_faf5_name": "Hartford CT",
+    "logistics_park": "Windsor / I-91 DS, CT",
+    "lat": 41.852,
+    "lon": -72.643
+  },
+  "242": {
+    "node_id": "DS_DCA",
+    "role": "DS",
+    "official_faf5_name": "Washington DC-VA-MD-WV (MD Part)",
+    "logistics_park": "Upper Marlboro / DC Metro DS, MD",
+    "lat": 38.816,
+    "lon": -76.749
+  },
+  "511": {
+    "node_id": "DS_RIC",
+    "role": "DS",
+    "official_faf5_name": "Richmond VA",
+    "logistics_park": "Chester / I-95 DS, VA",
+    "lat": 37.357,
+    "lon": -77.441
+  },
+  "512": {
+    "node_id": "DS_ORF",
+    "role": "DS",
+    "official_faf5_name": "Virginia Beach-Norfolk VA-NC (VA Part)",
+    "logistics_park": "Suffolk / Hampton Roads DS, VA",
+    "lat": 36.728,
+    "lon": -76.583
+  },
+  "362": {
+    "node_id": "DS_BUF",
+    "role": "DS",
+    "official_faf5_name": "Buffalo NY  CFS Area",
+    "logistics_park": "Lancaster / I-90 DS, NY",
+    "lat": 42.9,
+    "lon": -78.67
+  },
+  "261": {
+    "node_id": "DS_DTW",
+    "role": "DS",
+    "official_faf5_name": "Detroit MI",
+    "logistics_park": "Romulus / I-94 DS, MI",
+    "lat": 42.222,
+    "lon": -83.396
+  },
+  "391": {
+    "node_id": "DS_CVG",
+    "role": "DS",
+    "official_faf5_name": "Cincinnati OH-KY-IN (OH Part)",
+    "logistics_park": "West Chester / I-75 DS, OH",
+    "lat": 39.335,
+    "lon": -84.405
+  }
+}
